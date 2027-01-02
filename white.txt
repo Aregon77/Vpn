@@ -1,0 +1,33 @@
+#profile-title: ALL VPN (белые списки)
+#profile-update-interval: 1
+vless://e3af693e-ab86-4376-80a3-c73c50182ef5@46.173.214.160:443?security=tls&encryption=none&type=ws&sni=happ.baza52.pro&host=happ.baza52.pro&path=%2Fvpn%2Fgift48%2Fsocket%2F1&alpn=http%2F1.1&fp=safari#ALL%20VPN%201%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=ios#ALL%20VPN%202%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=firefox#ALL%20VPN%203%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=edge#ALL%20VPN%204%20%7C%200ms
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=chrome#ALL%20VPN%205%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=qq#ALL%20VPN%206%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=safari#ALL%20VPN%207%20%7C%200ms
+vless://344e1567-a666-484e-98cb-737aa9873952@195.208.121.43:443?security=tls&sni=gate.yandex-cdn-id.site&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto&fp=chrome#ALL%20VPN%208%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome#ALL%20VPN%209%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=safari#ALL%20VPN%2010%20%7C%200ms
+vless://344e1567-a666-484e-98cb-737aa9873952@195.208.121.43:443?security=tls&sni=gate.yandex-cdn-id.site&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto&fp=firefox#ALL%20VPN%2011%20%7C%200ms
+vless://344e1567-a666-484e-98cb-737aa9873952@195.208.121.43:443?security=tls&sni=gate.yandex-cdn-id.site&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto&fp=android#ALL%20VPN%2012%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=firefox#ALL%20VPN%2013%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=chrome#ALL%20VPN%2014%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=ios#ALL%20VPN%2015%20%7C%200ms
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=android#ALL%20VPN%2016%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=qq#ALL%20VPN%2017%20%7C%200ms
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=qq#ALL%20VPN%2018%20%7C%200ms
+vless://e3af693e-ab86-4376-80a3-c73c50182ef5@46.173.214.160:443?security=tls&encryption=none&type=ws&sni=happ.baza52.pro&host=happ.baza52.pro&path=%2Fvpn%2Fgift48%2Fsocket%2F1&alpn=http%2F1.1&fp=qq#ALL%20VPN%2019%20%7C%200ms
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=edge#ALL%20VPN%2020%20%7C%200ms
+vless://e3af693e-ab86-4376-80a3-c73c50182ef5@46.173.214.160:443?security=tls&encryption=none&type=ws&sni=happ.baza52.pro&host=happ.baza52.pro&path=%2Fvpn%2Fgift48%2Fsocket%2F1&alpn=http%2F1.1&fp=edge#ALL%20VPN%2021%20%7C%200ms
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=safari#ALL%20VPN%2022%20%7C%200ms
+vless://344e1567-a666-484e-98cb-737aa9873952@195.208.121.43:443?security=tls&sni=gate.yandex-cdn-id.site&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto&fp=qq#ALL%20VPN%2023%20%7C%200ms
+vless://e3af693e-ab86-4376-80a3-c73c50182ef5@46.173.214.160:443?security=tls&encryption=none&type=ws&sni=happ.baza52.pro&host=happ.baza52.pro&path=%2Fvpn%2Fgift48%2Fsocket%2F1&alpn=http%2F1.1&fp=firefox#ALL%20VPN%2024%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=safari#ALL%20VPN%2025%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=chrome#ALL%20VPN%2026%20%7C%200ms
+vless://344e1567-a666-484e-98cb-737aa9873952@195.208.121.43:443?security=tls&sni=gate.yandex-cdn-id.site&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto&fp=edge#ALL%20VPN%2027%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=qq#ALL%20VPN%2028%20%7C%200ms
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=firefox#ALL%20VPN%2029%20%7C%200ms
+vless://e3af693e-ab86-4376-80a3-c73c50182ef5@46.173.214.160:443?security=tls&encryption=none&type=ws&sni=happ.baza52.pro&host=happ.baza52.pro&path=%2Fvpn%2Fgift48%2Fsocket%2F1&alpn=http%2F1.1&fp=ios#ALL%20VPN%2030%20%7C%200ms
+vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=firefox#ALL%20VPN%2031%20%7C%200ms
